@@ -1,0 +1,3 @@
+# Los .bat necesitan CRLF y los .sh necesitan LF, tambien en Windows
+*.bat text eol=crlf
+*.sh text eol=lf

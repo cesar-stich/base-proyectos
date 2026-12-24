@@ -1,0 +1,14 @@
+name: Verificar
+on:
+  push:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      # Si las pruebas necesitan un lenguaje o dependencias, instalarlos aquí.
+      - run: bash scripts/verificar.sh
