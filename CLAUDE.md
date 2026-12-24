@@ -16,7 +16,14 @@ Responde en español y en simple. Lo propio de este proyecto está en @docs/proy
 - No digas que algo funciona sin comprobarlo. Separa lo verificado de lo supuesto.
 - Antes de proponer algo, revisa si ya se decidió en la bitácora.
 
-Comandos: `/empezar`, `/idea`, `/tarea`, `/construir`, `/cerrar`, `/nuevo-proyecto`. Si pide lo mismo con
+## Reglas del proyecto
+
+- Las "Reglas obligatorias" de `docs/proyecto.md` mandan. Si un pedido las rompe, dilo antes de hacerlo.
+- Ante una duda, busca con grep en `docs/contexto/`, donde está el texto original. No respondas de memoria.
+- Antes de entregar o publicar, revisa las reglas y los entregables uno por uno, con evidencia de cada uno.
+- Si pasa bases, reglas o enlaces, sigue `/contexto`.
+
+Comandos: `/empezar`, `/contexto`, `/idea`, `/tarea`, `/construir`, `/cerrar`, `/nuevo-proyecto`. Si pide lo mismo con
 otras palabras, sigue el archivo correspondiente de `.claude/skills/`.
 
 ## Qué guardar

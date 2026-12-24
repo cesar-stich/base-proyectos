@@ -10,6 +10,20 @@
 - **Está listo cuando:**
 - **Fecha límite:**
 
+## Reglas obligatorias
+
+Mandan sobre cualquier idea o preferencia. Cada una con su fuente en `docs/contexto/`.
+
+- [ ] (falta definir)
+
+## Qué se entrega
+
+- [ ] (falta definir)
+
+## Cómo se evalúa
+
+- (falta definir)
+
 ## Comandos del proyecto
 
 - Instalar:

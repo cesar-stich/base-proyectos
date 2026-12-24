@@ -12,12 +12,25 @@ El repo es la memoria: lo que no está aquí, la siguiente sesión no lo sabe.
 
 En la nube: abrir una sesión nueva y elegir el repo.
 
+**Con un repo vacío**, en una sesión abierta en ese repo:
+
+```text
+Copia en este repo todos los archivos de https://github.com/cesar-stich/base-proyectos, incluidos los
+ocultos como .claude y .github. Haz commit y súbelo a main. Después lee CLAUDE.md y sigue
+.claude/skills/nuevo-proyecto/SKILL.md para definir mi proyecto. Esta es la información del proyecto:
+
+(pegar aquí las bases, reglas y enlaces)
+```
+
+Al terminar, abrir una sesión nueva para que carguen los comandos y candados.
+
 ## Comandos
 
 | Comando | Qué hace |
 | --- | --- |
 | `/nuevo-proyecto` | Define el proyecto y llena los archivos |
 | `/empezar` | Dice en qué quedamos y qué sigue |
+| `/contexto` y la información | Guarda bases, reglas o enlaces, y saca lo obligatorio |
 | `/idea` y la idea | La ordena, busca parecidas y la guarda |
 | `/tarea 002`, o `/tarea` y lo que necesitas | Hace o crea una tarea |
 | `/construir` y qué | Plan, rama aparte, pruebas y aprobación |
